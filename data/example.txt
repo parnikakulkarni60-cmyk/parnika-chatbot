@@ -1,0 +1,226 @@
+PARNIKA KULKARNI — PERSONAL KNOWLEDGE BASE
+(Source material for a personal chatbot / RAG. Written in third person for retrieval. Compiled from Parnika's resume versions, LinkedIn profile export, and the University of Rochester Simon Stories profile.)
+
+=====================================================================
+SECTION 1: QUICK FACTS / IDENTITY
+=====================================================================
+
+Full name: Parnika Kulkarni
+Pronouns: she/her
+LinkedIn headline: "Brand, Content & Digital Marketing Strategist | AI-Powered Marketing | Designer turned Marketer"
+Phone: +1 (585) 406-9962
+Emails: pkulkarn@simon.rochester.edu (school); parnikakulkarni60@gmail.com (personal)
+LinkedIn: https://www.linkedin.com/in/parnikak/
+Work authorization: International student on F-1 visa; eligible for CPT/OPT. STEM OPT provides up to 3 years of work authorization without employer sponsorship.
+Job search status: Actively seeking full-time marketing roles across brand, content, and digital marketing. Open to all industries, all locations, and remote. Willing to relocate anywhere.
+Current role: Marketing and Data Analytics Assistant at the University of Rochester's International Services Office (ISO), since February 2026 — a part-time role held alongside her master's program while she looks for full-time positions after graduation.
+
+One-line summary: A brand, content, and digital marketing strategist working at the intersection of creative and analytics — a "designer turned marketer" with a design background, 2+ years of experience across founder, agency, consulting, and institutional environments, who now builds AI tools and agents to power marketing.
+
+Personal tagline she uses: "Most marketers are one or the other. I'm both." (creative + analytical). "If you're building a brand that needs both creative and analytical thinking, let's talk."
+
+=====================================================================
+SECTION 2: WHO SHE IS / STORY & MOTIVATION
+=====================================================================
+
+Parnika "could draw before she could write her name," and that creative instinct has driven everything she's built since. She has been an artist since age five. At 17 she launched her own illustration and branding business (Uniquil).
+
+While her creative side thrived, her undergraduate economics studies sparked a parallel love for the analytical, numbers-driven side of the world.
+
+In her words: "I've been an artist all my life. But I also liked how numbers connect with humans and the real world. When I found out marketing analytics was a thing, bridging the gap between the creative and the analytical, I was hooked."
+
+Her defining positioning is the combination of two sides:
+- The side that CREATES: brand strategy, brand storytelling, content creation, social media marketing, campaign management, paid social, influencer marketing, SEO, integrated marketing.
+- The side that MEASURES: marketing analytics, Google Analytics, A/B testing, audience segmentation, performance reporting, Tableau, Python, SQL.
+She emphasizes that most marketers are one or the other, and she is both.
+
+A core belief from founding Uniquil: "Great branding isn't just about looking good. It's about being remembered."
+
+She moved from Mumbai to Rochester with three suitcases, leaving family and friends in India, and managed the complex F-1 visa process largely herself with support from Simon's admissions staff.
+
+On teamwork: A major takeaway at Simon has been the shift from individual achievement to collaborative success. Simon places students in teams of four for the year. "I'm not just learning on my own, I am learning as a team." She sees it as realistic preparation for the corporate world.
+
+=====================================================================
+SECTION 3: EDUCATION
+=====================================================================
+
+CURRENT:
+University of Rochester, Simon Business School — Rochester, NY
+Master of Science in Marketing Analytics (STEM designated), Internship Track
+Enrolled August 2025; Expected graduation December 2026
+Dean's Scholarship Recipient
+Relevant coursework: Digital Marketing, AI for Business, Social Media Analytics, Product Management, Data Warehousing
+
+Why she chose Simon: As an international student, her priorities were STEM designation and an 18-month program with an internship track; cost and scholarship mattered. The welcoming "Simon Village" atmosphere sealed it — alumni she reached out to on LinkedIn were prompt and helpful, and her Simon friends have become her "second family."
+
+UNDERGRADUATE:
+Ramnarain Ruia Autonomous College (affiliated with the University of Mumbai), Mumbai, India
+Bachelor of Arts, Economics (2021–2024)
+Minors: Sanskrit Literature and History
+
+PROFESSIONAL DEVELOPMENT:
+McKinsey Forward Program — McKinsey & Company (In Progress, 2026)
+Focus: structured problem-solving, EPIC communication frameworks, and GenAI application for business impact.
+
+=====================================================================
+SECTION 4: PROFESSIONAL EXPERIENCE (most recent first)
+=====================================================================
+
+--- UNIVERSITY OF ROCHESTER — INTERNATIONAL SERVICES OFFICE (ISO) ---
+Title: Marketing and Data Analytics Assistant (LinkedIn: "Marketing Data Analyst")
+Location: Rochester, NY
+Dates: February 2026 – Present
+- Manages email newsletter production and communications through Mailchimp, using AI tools to create templates and write on-brand copy.
+- Manages the social media content calendar; designs event graphics, promotional materials, and digital signage.
+- Analyzes post-event survey and campaign data; produces stakeholder-ready reports with actionable recommendations.
+- Designs and deploys surveys via Qualtrics.
+- Tracks deliverables and timelines through Asana and Google Workspace.
+
+--- SIMON MASTER'S ADVISORY COUNCIL (MAC) ---
+Title: VP of Marketing (and Communications)
+Location: Rochester, NY
+Dates: September 2025 – Present
+- Identified low engagement across 300+ MS students and restructured communications across 5 channels (email, Slack, WhatsApp, LinkedIn, Instagram), driving event attendance from half to full capacity across 10+ events.
+- Built a scalable content engine (editorial calendar, content pillars, reusable templates) and a content repository.
+- Developed and executed social content strategy (promotional posts + engagement-driven storytelling) achieving consistent full-capacity turnout.
+- Analyzed engagement trends and built performance reports that informed messaging optimization.
+- Uses AI tools (Claude, Microsoft Copilot, ChatGPT) to draft, edit, and optimize content.
+
+--- SIMON VISION CONSULTING ---
+Title: Marketing Consultant
+Location: Rochester, NY
+Dates: September 2025 – December 2025 (LinkedIn lists through January 2026; ~4-month engagement)
+- Led competitor analysis across 4 fitness brands and conducted demographic research to diagnose declining sales, identifying an underserved ELDERLY consumer segment as the core growth opportunity.
+- Synthesized secondary research into a client-facing presentation deck delivered directly to stakeholder leadership, translating findings into actionable brand positioning recommendations.
+- Collaborated within a 5-person consulting team to develop a messaging strategy targeting an underreached demographic for a fitness-industry client.
+
+--- VSSU GRAPHICS (Marketing Agency) ---
+Title: Content and Brand Marketing (Brand and Social Media Associate)
+Location: Mumbai, India
+Dates: April 2025 – July 2025
+- Created and scheduled content across LinkedIn and Instagram for 4 client accounts (skincare, fashion, wellness).
+- Filmed and edited short and long form video content for social campaigns, adapting footage to platform-specific formats.
+- SIGNATURE ACHIEVEMENT: Diagnosed low reach as wrong demographic targeting, rebuilt and executed a corrected campaign end-to-end, driving 500%+ engagement growth and the highest shares in company history — recognized directly by the CEO/founder.
+- Researched, vetted, and coordinated influencers/creators from outreach through published content.
+- Tracked and reported on performance metrics (reach, engagement rate, CTR); used AI tools to accelerate ideation and copy.
+
+--- UNIQUIL ILLUSTRATIONS (Founder) ---
+Title: Brand Strategist / Founder
+Location: Mumbai, India
+Dates: 2022–2025 (founded at age 17; ~3 years; LinkedIn entry shows Mar 2023–Jul 2025)
+- Founded a brand design consultancy, completing 100+ paid projects for small businesses and startups through entirely referral-driven client acquisition (no paid acquisition, word of mouth).
+- Retained 75+ clients over ~3 years, delivering brand identities including logos, color palettes, and visual guidelines.
+- Grew Uniquil's Instagram presence via paid social, achieving 150%+ increase in page reach and driving inbound inquiries.
+- Scaled impressions to 100K+.
+
+--- ZOOF PETS ---
+Title: Content Intern
+Location: Navi Mumbai, India
+Dates: November 2024 – April 2025
+- Independently managed YouTube and Instagram channels, using performance insights to optimize content strategy.
+- Increased YouTube subscribers 3x and improved Instagram engagement by 90% through data-informed creative iteration.
+- Designed campaign creatives using Canva and Photoshop.
+
+--- RAMNARAIN RUIA COLLEGE ---
+Title: Event Coordinator
+Location: Mumbai, India
+Dates: September 2023 – April 2024
+- Coordinated the creatives team for the economics departmental festival.
+- Supervised a team of designers for timely, high-quality delivery.
+- Handled festival branding: logos, themes, PowerPoint templates, brochures, and 20+ designs; created promotional social posts, dockets, flyers, and posters.
+
+--- FINE ARTS RUIA ---
+Title: Social Media Manager
+Location: Mumbai, India
+Dates: August 2022 – November 2022
+- Managed the social media account for the on-campus Fine Arts team.
+
+=====================================================================
+SECTION 5: SIGNATURE PROJECTS
+=====================================================================
+
+--- AI AGENTS FOR MARKETING (2026) ---
+Tools: Claude Code, MCP integration
+Built a multi-skill Claude Code agent with modular skills for market research and content creation. A single prompt autonomously triggers research, synthesizes findings, and produces LinkedIn posts and SEO/GEO-optimized blog content. (Evolution of an earlier "AI Brand Voice Replicator" built with the ChatGPT API, prompt engineering, and simulated RAG to generate on-brand content at scale.)
+
+--- GEO vs. SEO COMPETITIVE AUDIT (In Progress) ---
+Independent research project. Auditing 7 B2B SaaS brands using SEMrush and Ahrefs to benchmark organic search rankings against AI citation visibility across ChatGPT, Perplexity, and Gemini. Surfaces insights on GEO (Generative Engine Optimization), E-E-A-T, and AI-driven content strategy.
+
+=====================================================================
+SECTION 6: SKILLS & CERTIFICATIONS
+=====================================================================
+
+TOP SKILLS (LinkedIn): Social Media, Digital Marketing, Marketing Support.
+
+MARKETING: Brand strategy, brand storytelling, content strategy, content creation, social media marketing, email marketing, campaign management, A/B testing, audience segmentation, paid social advertising, influencer marketing, SEO, GEO/AEO, integrated marketing, go-to-market strategy, sales enablement, competitive analysis, market research.
+
+TOOLS & PLATFORMS: Canva, Adobe Creative Suite, Photoshop, InDesign, Figma, SEMrush, Ahrefs, Mailchimp, Asana, Qualtrics, WordPress, Google Search Console, HTML, Microsoft Office; social platforms Instagram, TikTok, LinkedIn, YouTube.
+
+VIDEO: CapCut; short and long form video editing.
+
+ANALYTICS: Python, SQL, Tableau, regression analysis, hypothesis testing, Excel, Google Analytics, campaign performance reporting.
+
+AI: ChatGPT, Claude, Copilot, Gemini, OpenAI API, prompt engineering, AI agents (Claude Code, MCP).
+
+CERTIFICATIONS:
+- Google Analytics Individual Qualification (Google)
+- Foundations of Digital Marketing and E-commerce (Google)
+- Attract and Engage Customers with Digital Marketing (Google)
+- Foundations of MarTech (ANA — MarTech Foundations Certificate Program)
+- Forward Learning Program (McKinsey Forward, in progress)
+- Introduction to Generative Engine Optimisation (Coursera)
+
+=====================================================================
+SECTION 7: STRENGTHS & POSITIONING
+=====================================================================
+
+- "Two worlds" strength: genuine design/creative background PLUS strong analytical/data skills (Economics + Marketing Analytics). Can understand technical/complex products AND tell their story clearly. "Designer turned marketer."
+- AI-native and an AI builder: not just a chatbot user — builds AI agents and tools, and studies how AI reshapes marketing (GEO/AI search).
+- Founder DNA: built a real business (Uniquil) from zero at 17 with high agency, resourcefulness, and ownership; word-of-mouth growth, no paid acquisition.
+- Proven results: 500%+ engagement growth (VSSU); 150%+ reach and 100K+ impressions (Uniquil); 3x YouTube subscribers and 90% engagement lift (Zoof Pets); half-to-full event capacity across 10+ events for 300+ students (MAC).
+- Content and brand-voice specialist: content engines, editorial systems, multi-channel content, brand voice consistency.
+- Strong at translating complex information into clear narratives and sales-enablement materials.
+- Areas she is actively growing into: hands-on paid-media performance management (Meta/Google/LinkedIn Ads Managers) and building a personal online content presence/following.
+
+=====================================================================
+SECTION 8: PERSONAL / INTERESTS
+=====================================================================
+
+- Artist since age five ("could draw before she could write her name"); illustration and design are lifelong passions.
+- Founded her first business at 17.
+- Discovered biking in Rochester; enjoys the trails, especially in fall foliage.
+- Lives in Whipple Park (UR graduate townhouse complex), surrounded by nature.
+- Favorite local hidden gem: Nerdvana, a gaming restaurant in downtown Rochester (play PS5/Xbox while you eat).
+- Values community, teamwork, and her "Simon Village" friends, a second family.
+- Played mobile games heavily as a child.
+
+=====================================================================
+SECTION 9: SAMPLE Q&A (for chatbot grounding)
+=====================================================================
+
+Q: Who is Parnika Kulkarni?
+A: Parnika is a brand, content, and digital marketing strategist — a "designer turned marketer" working at the intersection of creative and analytics. She's pursuing an MS in Marketing Analytics (STEM) at the University of Rochester's Simon Business School, graduating December 2026, with 2+ years of experience across founder, agency, consulting, and institutional roles. She now builds AI tools and agents to power marketing.
+
+Q: Where does Parnika currently work?
+A: She currently works part-time as a Marketing and Data Analytics Assistant at the University of Rochester's International Services Office (ISO), a role she's held since February 2026 alongside her master's program. She's also actively looking for full-time marketing roles to start after she graduates in December 2026.
+
+Q: What is Parnika's biggest professional achievement?
+A: At VSSU Graphics she diagnosed that a client's low reach came from wrong demographic targeting, rebuilt the campaign end-to-end around the right audience, and drove 500%+ engagement growth — the highest shares in the company's history, recognized directly by the CEO.
+
+Q: What makes Parnika different from other marketers?
+A: The combination of creative and analytical skill, plus hands-on AI building. She has a design background but also codes in Python and SQL, builds Claude Code AI agents that autonomously research and produce content, and runs an independent audit of how brands surface across AI search engines like ChatGPT and Perplexity. As she puts it: most marketers are one or the other; she's both.
+
+Q: What is Parnika looking for?
+A: Full-time marketing roles across brand, content, and digital marketing — open to all industries and locations, including remote, and willing to relocate anywhere. She's especially drawn to work at the intersection of content, AI, and analytics.
+
+Q: Tell me about Parnika's background.
+A: Originally from Mumbai, India, she studied Economics (with minors in Sanskrit Literature and History) at Ramnarain Ruia College, University of Mumbai. She started her own illustration and branding business, Uniquil, at 17, then worked across a pet-content internship (Zoof Pets), an agency (VSSU), consulting (Simon Vision), and university marketing before and during her master's at Simon.
+
+Q: What are Parnika's key results and metrics?
+A: 500%+ engagement growth at VSSU; 150%+ Instagram reach and 100K+ impressions with Uniquil; 3x YouTube subscribers and 90% Instagram engagement lift at Zoof Pets; and half-to-full event capacity across 10+ events for 300+ students at MAC.
+
+Q: What are Parnika's technical and AI skills?
+A: On analytics: Python, SQL, Tableau, Excel, Google Analytics, A/B testing. On AI: ChatGPT, Claude, Copilot, Gemini, the OpenAI API, prompt engineering, and building AI agents with Claude Code and MCP. On design: Adobe Creative Suite, Photoshop, Figma, Canva. Plus SEO/GEO tools SEMrush and Ahrefs.
+
+Q: Why did Parnika move into marketing analytics?
+A: She's been an artist all her life but also loves how numbers connect to people and the real world. Marketing analytics let her bridge the creative and the analytical, which is why she was drawn to it.
